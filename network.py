@@ -21,7 +21,6 @@ parser = argparse.ArgumentParser(description='Network Configuration')
 parser.add_argument('-a', '--address', help='IP address', required=True)
 parser.add_argument('-n', '--netmask', help='Netmask in octet, ex: 255.255.255.0', default='')
 parser.add_argument('-c', '--cidr', help='Netmask in CIDR notation, ex: /24', default=24)
-
 args = parser.parse_args()
 
 netmask = args.netmask
